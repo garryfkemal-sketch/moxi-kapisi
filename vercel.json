@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "https://moxi-film.netlify.app/$1" }
+  ]
+}
